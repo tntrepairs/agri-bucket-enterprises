@@ -1,0 +1,108 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth;scrollbar-color:#52885a #e9eee2}body,h1,h2,h3,p{margin:0}body,button,input,textarea{font:400 17px/1.5 'Outfit Variable',sans-serif;color:#122116}a,button,summary{cursor:pointer;color:inherit;text-decoration:none;transition:transform .18s,background .2s,color .2s}button{border:0;background:none;padding:0}button:active,.pill:active{transform:scale(.97)}:focus-visible{outline:3px solid #eb9437;outline-offset:3px}::selection{color:white;background:#286d30}svg{width:20px;height:20px;stroke-width:1.8;vertical-align:middle}img{object-fit:cover;display:block;width:100%}#home{background:#043e19 url(/leaves.svg);color:white}.shell,.wrap{width:89%;max-width:1440px;margin:auto}header,nav,.logo,.pill,.cards,.hero,.badge,summary,form label,article{display:flex;align-items:center}header{justify-content:space-between;padding:2vw 0 4vw;position:relative;z-index:2}.logo{gap:10px;font-size:23px;line-height:1;font-weight:650;letter-spacing:-.03em;width:fit-content}.logo img{width:54px;height:54px;border-radius:50%}.logo small{display:block;text-transform:uppercase;font-size:11px;letter-spacing:.31em;margin-top:6px}nav{gap:2.25vw;font-size:clamp(15px,1.21vw,19px);color:#d5e6d6}nav a:first-child,nav a:hover{color:white}nav a:first-child:before{content:'';display:inline-block;background:#dcffd6;width:6px;height:6px;border-radius:50%;vertical-align:middle;margin-right:9px}.mobile{display:none}.pill{display:inline-flex;gap:14px;background:#d9fbd5;color:#092b11;padding:13px 23px;border-radius:50px;font-weight:550;font-size:16px;line-height:1.35}.pill:hover{background:#b2ea9e}.pill svg,.cards svg:last-child{transition:transform .3s}.pill:hover svg,.cards a:hover svg:last-child{transform:translateX(4px)}
+.hero{align-items:stretch;gap:4.3%;width:104%;padding-bottom:1.8vw}.copy,.frame{width:47.85%}.copy{padding:2.55vw 0;display:flex;flex-direction:column;align-items:flex-start}h1{font-size:min(5.95vw,96px);line-height:1.105;letter-spacing:-.035em;font-weight:610}.copy p{font-size:clamp(17px,1.44vw,23px);max-width:29em;margin:2.35vw 0 2.8vw;color:#f0faef}.cards{width:100%;gap:4%;margin-top:5vw}.cards a{flex:1;background:#ededd9;color:#1e3016;padding:clamp(16px,1.6vw,28px);position:relative;border-radius:17px}.cards a+a{background:#dceffc;color:#102937}.cards svg:first-child{width:34px;height:34px;stroke-width:1.5}.cards strong{display:block;font-weight:600;font-size:min(2.45vw,40px);margin:1.3vw 0 .25vw;letter-spacing:-.03em}.cards a>span,.badge small{font-size:clamp(14px,1.16vw,19px)}.cards svg:last-child{position:absolute;right:18px;top:20px}.frame{position:relative;overflow:hidden;border-radius:25px;background:#aaca98}.frame img{position:absolute;inset:0;height:100%;opacity:0;transition:opacity .85s ease-in-out}
+.frame img[aria-hidden="false"]{opacity:1}
+.frame img:first-child{opacity:1}
+.badge{position:absolute;bottom:3.5%;gap:12px}.badge{left:4%;background:#dcfbd8;border-radius:14px;color:#103f1b;padding:13px 19px;font-size:22px;font-weight:600;line-height:1.25}.badge small{display:block;font-weight:400;margin-top:3px}.badge svg{width:38px;height:38px}.mobile,.close{background:white;color:#15391b;border-radius:50%;width:46px;height:46px}.wrap{padding:7vw 0}h2,.wrap .scroll-reveal-text{font-size:clamp(35px,3.9vw,65px);line-height:1.2;font-weight:550;letter-spacing:-.03em;text-wrap:balance}.wrap .scroll-reveal-text{font-weight:450;text-wrap:pretty}.story,.faq,.steps{display:grid;grid-template-columns:1.7fr 1fr;gap:5%;align-items:end}.story{margin-top:6vw}.story img{aspect-ratio:1.5;border-radius:20px}.wrap p,dialog p{color:#526055;margin:18px 0 26px}.dark{background:#103c1c;color:white}.dark:hover{background:#25642c}#products,#wholesale{text-align:center}#products{padding-top:3vw}.catalogue{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4vw;margin-top:4vw}.catalogue button{width:100%;border:1px solid #dbe2d9;border-radius:18px;padding:24px 0;font-size:15px}.catalogue button:hover{background:#eff7ea}.catalogue b{display:block;font-size:clamp(17px,1.52vw,26px);font-weight:500}.catalogue img{width:64%;aspect-ratio:.68;border-radius:100vw;margin:22px auto;transition:transform .4s}.catalogue button:hover img{transform:scale(1.05)}#prices{background:#eeefdf}#prices .story{margin-top:0;grid-template-columns:1fr 1fr;align-items:center}.steps,.faq{grid-template-columns:1fr 1fr;align-items:start;gap:24px}.steps{margin:4vw 0 32px;text-align:left}article,details{border:1px solid #dce4da;border-radius:15px;padding:24px}article{gap:22px;height:100%}article img{width:33%;aspect-ratio:1;border-radius:12px}article p,details p{font-size:16px}.wrap article p,.wrap details p{margin:8px 0 0}h3{font-size:23px;font-weight:550;margin-top:12px}.faq h2{max-width:13em}details{margin-bottom:12px}summary,form label{justify-content:space-between;list-style:none}summary::-webkit-details-marker{display:none}summary svg{transition:transform .25s;flex:none}details[open] svg{transform:rotate(45deg)}footer{background:#0b160c;color:white}footer h2{margin:44px 0 22px}footer a:not(.logo){display:block;margin:12px 0;color:#deeddd}footer a:hover{text-decoration:underline}footer .wrap>div{font-weight:700;font-size:min(13.75vw,222px);letter-spacing:-.04em;color:#243324;white-space:nowrap}
+dialog{width:min(94%,500px);border:none;border-radius:20px;padding:32px;color:#122116}dialog::backdrop{background:#001708aa}body:has(dialog[open]){overflow:hidden}dialog h2{font-size:30px;padding-right:35px}.close{position:absolute;right:14px;top:14px;background:#edf3eb}form{display:grid;gap:10px}input,textarea{padding:9px;border:1px solid #bdcbbd;border-radius:9px;width:100%;min-width:0}label input{width:110px}form a{text-align:center}form button{justify-content:center}
+@media(max-width:1050px){.mobile{display:block}.logo{margin-right:auto}header{gap:12px;padding:24px 0 36px}nav{display:none}nav.open{display:grid;position:absolute;top:85%;background:white;color:#12371a;padding:24px;border-radius:16px;right:0;min-width:210px;gap:16px}nav a:first-child,nav a:hover{color:#25622b}nav a:first-child:before{display:none}.catalogue{grid-template-columns:repeat(3,1fr)}.cards strong{font-size:23px}.cards a>span{font-size:13px}.badge{padding:12px;font-size:18px}.steps{grid-template-columns:1fr}article img{max-width:160px;margin-left:auto}}
+@media(max-width:800px){.hero{width:100%;padding-bottom:16px}.copy,.frame{width:100%}.copy{display:contents}.hero{display:grid;gap:0}.frame{grid-row:4;border-radius:18px}.cards{grid-row:5}.cards a{height:100%}.hero>.copy>.pill{justify-self:start}.wrap{padding:60px 0}.story,.faq,#prices .story{grid-template-columns:1fr;gap:26px}.catalogue{grid-template-columns:repeat(2,1fr);gap:13px;margin:30px 0}.logo{font-size:18px;gap:7px}.logo img{width:42px;height:42px}.logo small{font-size:9px}.mobile{width:40px;height:40px}header{gap:8px}header .pill{padding:12px 15px;font-size:14px}header .pill svg{display:none}.cards strong{font-size:5vw;margin:15px 0 5px}.cards a{padding:14px}.cards svg:last-child{right:12px;top:16px}.badge svg{width:26px}.badge{gap:7px}article,details{padding:16px}article{gap:12px}.steps{margin-top:28px}.wrap .scroll-reveal-text{font-size:30px}dialog{padding:24px}}
+@media(max-width:380px){header .pill{padding:10px;font-size:13px}.logo img{width:35px;height:35px}.badge svg{display:none}.catalogue b{font-size:15px}.cards svg:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}h1 span{opacity:1!important;filter:none!important;transform:none!important}}
+
+.shell {
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: calc(100svh - var(--bar-height));
+}
+.copy { justify-content: center }
+@media (min-width: 801px) {
+  header { padding-block: min(2vw, 3svh) min(4vw, 5svh) }
+  .copy { padding-block: min(2.55vw, 3svh) }
+  h1 { font-size: clamp(46px, min(5.95vw, 9svh), 96px) }
+  .copy p { margin-block: min(2.35vw, 3svh) min(2.8vw, 4svh) }
+  .cards { margin-top: min(5vw, 6svh) }
+}
+@media (max-width: 800px) {
+  header { padding-block: clamp(12px, 2svh, 22px) clamp(16px, 3svh, 32px) }
+  header .pill, .mobile { min-height: 44px }
+  .mobile { width: 44px; flex-shrink: 0 }
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto minmax(150px, 1fr) auto;
+    row-gap: clamp(12px, 2svh, 22px);
+    padding-bottom: max(14px, env(safe-area-inset-bottom));
+  }
+  h1 { font-size: clamp(34px, min(12vw, 6.2svh), 70px); line-height: 1.04 }
+  .copy p { font-size: clamp(16px, 2svh, 19px); line-height: 1.4; margin: 0; max-width: 36em }
+  .copy .pill { padding: 11px 20px; min-height: 44px }
+  .badge { bottom: 12px; left: 12px; padding: 9px 12px; font-size: 16px }
+  .badge small { font-size: 13px }
+  .cards { margin: 0; gap: 12px }
+  .cards a { padding: 14px 12px; border-radius: 14px; min-width: 0 }
+  .cards strong { font-size: clamp(17px, 4.6vw, 24px); margin: 0; display: inline-block; vertical-align: middle }
+  .cards svg:first-child { width: 22px; height: 22px; margin-right: 7px }
+  .cards svg:last-child { display: none }
+  .cards a>span { display: block; margin-top: 5px; font-size: clamp(13px, 3.4vw, 16px) }
+}
+@media (max-width: 800px) and (max-height: 720px), (max-width: 370px) {
+  .cards a>span { display: none }
+  .cards a { padding: 11px 8px; text-align: center }
+  .hero { row-gap: 10px; grid-template-rows: auto auto auto minmax(120px, 1fr) auto }
+  header { padding-block: 10px 14px }
+  .badge small { display: none }
+  .badge svg { height: 22px }
+}
+@media (orientation: landscape) and (max-height: 520px) and (min-width: 560px) {
+  header { padding-block: 8px 12px }
+  .hero {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-rows: auto;
+    gap: 18px;
+    padding-bottom: 12px;
+  }
+  .hero .copy { display: flex; width: 100%; padding: 0; gap: 10px }
+  .hero .frame { width: 100%; grid-row: auto; min-height: 220px }
+  h1 { font-size: clamp(28px, 7.6svh, 39px); line-height: 1 }
+  .copy p { font-size: 15px; margin: 0; line-height: 1.3 }
+  .copy .pill { padding: 10px 16px; font-size: 15px }
+  .cards { display: none }
+  .badge { font-size: 16px; padding: 8px 12px }
+  .badge small { display: none }
+  .badge svg { height: 22px; width: 22px }
+  nav.open { max-height: 75svh; overflow-y: auto }
+}
+
+:root { --bar-height: 84px; scroll-padding-top: var(--bar-height) }
+.app-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #043e19 url(/leaves.svg);
+  color: white;
+  transition: transform .22s ease-out;
+}
+.app-bar.floating {
+  background: #043e19;
+  box-shadow: 0 1px 0 #ffffff16;
+}
+.app-bar.hidden-bar:not(:has(nav.open, :focus-visible)) {
+  transform: translateY(-101%);
+}
+.app-bar header {
+  width: 89%;
+  max-width: 1440px;
+  margin: auto;
+  height: var(--bar-height);
+  padding: 0;
+}
+.app-bar nav.open { max-height: calc(100dvh - var(--bar-height)); overflow-y: auto }
+@media (max-width: 800px) {
+  :root { --bar-height: 72px }
+}
+@media (max-height: 520px) {
+  :root { --bar-height: 62px }
+  .app-bar .logo img { width: 40px; height: 40px }
+}

@@ -1,0 +1,1 @@
+{"name":"agri-bucket","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"next":"^16","react":"^19","react-dom":"^19","motion":"^12","gsap":"^3","@fontsource-variable/outfit":"^5","lucide-react":"latest"}}
